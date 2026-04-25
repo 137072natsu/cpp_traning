@@ -67,3 +67,18 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.suo
+
+# Build フォルダ
+Debug/
+Release/
+x64/
+x86/
+
+# 一時ファイル
+*.log
